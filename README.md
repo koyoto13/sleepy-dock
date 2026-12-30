@@ -13,6 +13,7 @@ Windows may say it doesn't recognise the app, because the file isn't signed.
 ## What it does
 - Glass dock with animations, on every monitor
 - Start menu, search, control panel, Wi-Fi and Bluetooth
+- Glass Alt + Tab with previews of your windows
 - Windows + M puts your windows away one by one. Add Shift to bring them back
 - Animated backgrounds and a dock pet
 - Sleeps during full-screen games
