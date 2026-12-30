@@ -15,7 +15,9 @@ Windows may say it doesn't recognise the app, because the file isn't signed.
 - Start menu, search, control panel, Wi-Fi and Bluetooth
 - Glass Alt + Tab with previews of your windows
 - Windows + M puts your windows away one by one. Add Shift to bring them back
-- Animated backgrounds and a dock pet
-- Sleeps during full-screen games
+- Moving wallpapers: six built in, or your own picture, GIF or video
+- Your own banner inside the dock or top bar
+- Animated glass and a dock pet
+- Rests in full screen so games don't lag. The Windows key, Alt + Tab and the screen edges still bring it up
 
 Press **Ctrl + Alt + D** to quit. The normal taskbar comes back.
