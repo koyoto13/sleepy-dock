@@ -17,7 +17,9 @@ Windows may say it doesn't recognise the app, because the file isn't signed.
 - Windows + M puts your windows away one by one. Add Shift to bring them back
 - Moving wallpapers: six built in, or your own picture, GIF or video
 - Your own banner inside the dock or top bar
-- Animated glass and a dock pet
+- Animated glass
+- Buddies that live on your dock: 13 kinds, up to six at once, with hats, tricks and toys
+- Share your setup with friends as text
 - Rests in full screen so games don't lag. The Windows key, Alt + Tab and the screen edges still bring it up
 
 Press **Ctrl + Alt + D** to quit. The normal taskbar comes back.
