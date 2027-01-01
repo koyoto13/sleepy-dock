@@ -23,3 +23,8 @@ Windows may say it doesn't recognise the app, because the file isn't signed.
 - Rests in full screen so games don't lag. The Windows key, Alt + Tab and the screen edges still bring it up
 
 Press **Ctrl + Alt + D** to quit. The normal taskbar comes back.
+
+## Legal notice
+Sleepy Dock and its "Jarvis" voice commands are an independent, free, fan-made project. They are not affiliated with, endorsed by, sponsored by or otherwise connected to Marvel, Marvel Studios, The Walt Disney Company or any of their subsidiaries. All trademarks, names and characters belong to their respective owners, and no ownership of them is claimed here.
+
+If you represent Marvel or another rights holder and have a question or concern about this project, please contact me at **whyattdeveloper@gmail.com**. I will respond promptly and work with you in good faith to resolve it.
