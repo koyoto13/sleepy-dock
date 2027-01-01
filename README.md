@@ -19,6 +19,7 @@ Windows may say it doesn't recognise the app, because the file isn't signed.
 - Your own banner inside the dock or top bar
 - Animated glass
 - Buddies that live on your dock: 13 kinds, up to six at once, with hats, tricks and toys
+- Jarvis (beta): voice commands like "jarvis, open discord". Off until you turn him on, and nothing leaves your PC
 - Share your setup with friends as text
 - Rests in full screen so games don't lag. The Windows key, Alt + Tab and the screen edges still bring it up
 
